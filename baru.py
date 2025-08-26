@@ -146,7 +146,7 @@ def banner_grabber():
 while True:
     os.system("clear")
     print(banner)
-    print(Fore.CYAN + "=== Menu ViooXploit ===")
+    print(Fore.CYAN + "=== Menu Vioo Ganteng===")
     print("""
 [1] Port Scanner
 [2] IP Lookup
